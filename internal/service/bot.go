@@ -1,10 +1,10 @@
 package service
 
 import (
-	"max-chatbot/internal/model"
 	"context"
 	"fmt"
 	"log"
+	"max-chatbot/internal/model"
 	"strings"
 )
 

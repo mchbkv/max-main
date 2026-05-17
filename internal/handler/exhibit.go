@@ -22,12 +22,12 @@ func (h *ExhibitHandler) HandleListExhibits(w http.ResponseWriter, r *http.Reque
 	limitStr := r.URL.Query().Get("limit")
 	offsetStr := r.URL.Query().Get("offset")
 
-	limit := 100 
+	limit := 100
 	if l, err := strconv.Atoi(limitStr); err == nil && l > 0 {
 		limit = l
 	}
 
-	offset := 0 
+	offset := 0
 	if o, err := strconv.Atoi(offsetStr); err == nil && o >= 0 {
 		offset = o
 	}

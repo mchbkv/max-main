@@ -93,9 +93,9 @@ func (r *questRepo) GetUserProgress(ctx context.Context, userID, questID int) (*
 		if errors.Is(err, sql.ErrNoRows) {
 			// Return empty progress if no record exists yet
 			return &model.UserQuestProgress{
-				UserID:  userID,
-				QuestID: questID,
-				Score:   0,
+				UserID:      userID,
+				QuestID:     questID,
+				Score:       0,
 				IsCompleted: false,
 			}, nil
 		}
