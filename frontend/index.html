@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MAX Web App Chatbot</title>
+    <meta name="description" content="A demo chatbot for the MAX messenger with a Web App frontend. Browse exhibits and complete interactive quests.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css">
+    <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="app-header">
+        <button id="btn-back" class="btn-back hidden">
+            <i class="ph ph-caret-left"></i>
+        </button>
+        <h1 id="app-title" class="header-title">Exhibits</h1>
+        <div class="header-spacer"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-main" id="main-content">
+
+        <!-- View: Gallery -->
+        <div id="view-gallery" class="view gallery-grid">
+            <div class="skeleton-card">
+                <div class="skeleton-img"></div>
+                <div class="skeleton-text"></div>
+                <div class="skeleton-text short"></div>
+            </div>
+        </div>
+
+        <!-- View: Quests -->
+        <div id="view-quests" class="view hidden quest-list"></div>
+
+        <!-- View: Active Quest -->
+        <div id="view-quest-active" class="view hidden quest-active">
+            <div id="quest-progress" class="quest-progress-text">Question 1 of X</div>
+            <div class="question-card">
+                <h2 id="question-text" class="question-text">Loading...</h2>
+            </div>
+            <div id="question-options" class="question-options"></div>
+        </div>
+
+        <!-- View: Detail -->
+        <div id="view-detail" class="view hidden detail-view">
+            <img id="detail-image" class="detail-image" src="" alt="Exhibit">
+            <div class="detail-header">
+                <h2 id="detail-title" class="detail-title">Title</h2>
+                <span id="detail-location" class="detail-location-badge">Location</span>
+            </div>
+            <p id="detail-description" class="detail-description">Description...</p>
+        </div>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <button onclick="app.switchView('gallery')" id="nav-gallery" class="nav-btn active">
+            <i class="ph ph-image"></i>
+            <span>Gallery</span>
+        </button>
+        <button onclick="app.switchView('quests')" id="nav-quests" class="nav-btn">
+            <i class="ph ph-target"></i>
+            <span>Quests</span>
+        </button>
+    </nav>
+
+    <script src="app.js?v=10"></script>
+</body>
+</html>

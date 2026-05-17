@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+
+# SQL data dumps (keep only migration schemas)
+*.sql
+!migrations/*.sql
+
+# Parsed HTML pages
+*.html
+!frontend/index.html
+
+# JSON data dumps
+payload.json
+item.json
+
+# Compiled binaries
+*.exe
+tmp_server
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
